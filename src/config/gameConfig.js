@@ -12,11 +12,11 @@ export const GAME_CONFIG = {
 
   // ── 初始资源 ──
   initial: {
-    money: 80000,
-    fans: 200,
-    traineeCount: 5,
-    statMin: 18,
-    statMax: 42,
+    money: 300000,
+    fans: 2000,
+    traineeCount: 6,
+    statMin: 35,
+    statMax: 60,
     fatigue: 10,
     stress: 8,
   },
@@ -36,56 +36,56 @@ export const GAME_CONFIG = {
     vocal: {
       label: '声乐课',
       icon: '🎤',
-      statGain: { vocal: [4, 7] },
-      fatigue: [10, 14],
-      stress: [2, 4],
-      moneyCost: 400,
+      statGain: { vocal: [12, 18] },
+      fatigue: [5, 8],
+      stress: [1, 2],
+      moneyCost: 200,
       requiresTraining: true,
     },
     dance: {
       label: '舞蹈课',
       icon: '💃',
-      statGain: { dance: [4, 7] },
-      fatigue: [12, 16],
-      stress: [2, 4],
-      moneyCost: 400,
+      statGain: { dance: [12, 18] },
+      fatigue: [6, 10],
+      stress: [1, 2],
+      moneyCost: 200,
       requiresTraining: true,
     },
     rap: {
       label: '说唱课',
       icon: '🎧',
-      statGain: { rap: [4, 7] },
-      fatigue: [10, 14],
-      stress: [3, 5],
-      moneyCost: 400,
+      statGain: { rap: [12, 18] },
+      fatigue: [5, 8],
+      stress: [1, 3],
+      moneyCost: 200,
       requiresTraining: true,
     },
     physical: {
       label: '体能训练',
       icon: '🏋️',
-      statGain: { dance: [1, 3], looks: [0, 1] },
-      fatigue: [6, 10],
-      stress: [-2, 0],
-      moneyCost: 250,
+      statGain: { dance: [5, 7], looks: [4, 6] },
+      fatigue: [3, 6],
+      stress: [-4, -2],
+      moneyCost: 150,
       requiresTraining: true,
     },
     rest: {
       label: '休息',
       icon: '😴',
       statGain: {},
-      fatigue: [-28, -18],
-      stress: [-10, -5],
+      fatigue: [-35, -25],
+      stress: [-15, -8],
       moneyCost: 0,
       requiresTraining: false,
     },
     pr: {
       label: '公关活动',
       icon: '📸',
-      statGain: { charm: [2, 4], looks: [1, 3] },
+      statGain: { charm: [3, 6], looks: [2, 4] },
       fatigue: [5, 8],
       stress: [6, 14],
-      fansGain: [80, 250],
-      moneyCost: 1200,
+      fansGain: [150, 400],
+      moneyCost: 1000,
       requiresTraining: false,
     },
   },
@@ -101,16 +101,16 @@ export const GAME_CONFIG = {
 
   // ── 每日运营成本 ──
   dailyCosts: {
-    baseOperatingCost: 600,
-    perTraineeCost: 250,
-    perDebutedCost: 800,
-    perGroupCost: 500,
+    baseOperatingCost: 200,
+    perTraineeCost: 100,
+    perDebutedCost: 250,
+    perGroupCost: 150,
   },
 
   // ── 周末内部评级 ──
   rating: {
     interval: 7,
-    debutScoreThreshold: 58,  // 综合评分达标可出道
+    debutScoreThreshold: 48,  // 综合评分达标可出道
     minGroupSize: 2,
     maxGroupSize: 5,
     scoreWeights: {
@@ -124,13 +124,13 @@ export const GAME_CONFIG = {
 
   // ── 单曲发行 ──
   single: {
-    creationCost: 15000,
-    baseSales: 800,
+    creationCost: 8000,
+    baseSales: 5000,
     statWeight: 0.45,
     fansWeight: 0.35,
     charmWeight: 0.2,
-    revenuePerSale: 6,
-    cooldownDays: 30,
+    revenuePerSale: 12,
+    cooldownDays: 10,
   },
 
   // ── 练习生关系 ──
